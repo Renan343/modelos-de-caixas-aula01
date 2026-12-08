@@ -1,0 +1,15 @@
+html {
+    font-size: 100%;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-overflow: ellipsis;
+}
+
+.title {
+    text-align: center;
+    border: 1rem;
+    padding: 1rem;
+    
+}

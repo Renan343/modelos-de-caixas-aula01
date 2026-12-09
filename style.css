@@ -12,16 +12,14 @@ body {
     text-align: center;
     border: 1rem;
     padding: 1rem;
-    box-shadow: 0px 0px 12px red;
+    box-shadow: 0px 0px 12px rgb(97, 108, 255);
     margin-bottom: 100px;
 }
 
 .ad {
-    text-shadow: 0px 0px 12px color(blue);
+    text-shadow: 1px 1px 2px blue;
 
 }
-
-
 
 p {
     font-weight: 700;
